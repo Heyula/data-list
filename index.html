@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="tr" data-theme="light" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Yapay Zeka Araçları — Modern & SEO Uyumlu</title>
+  <meta name="description" content="Modern, erişilebilir ve hızlı tasarımla yapay zeka araçlarını keşfedin. Kategorilere göre filtreleyin, arayın ve karşılaştırın.">
+  <meta name="keywords" content="yapay zeka, AI araçları, chatbot, görüntü üretimi, makine öğrenimi, otomasyon, veri analizi">
+  <link rel="canonical" href="https://www.orneksite.com/" />
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+
+  <!-- Open Graph -->
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AI Araçları">
+  <meta property="og:title" content="Yapay Zeka Araçları — Modern & SEO Uyumlu">
+  <meta property="og:description" content="Modern, erişilebilir ve hızlı tasarımla yapay zeka araçlarını keşfedin.">
+  <meta property="og:url" content="https://www.orneksite.com/">
+  <meta property="og:image" content="https://www.orneksite.com/og-image.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Yapay Zeka Araçları — Modern & SEO Uyumlu">
+  <meta name="twitter:description" content="Modern, erişilebilir ve hızlı tasarımla yapay zeka araçlarını keşfedin.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      /* Light theme tokens */
+      --bg-light:#ffffff;
+      --bg-secondary:#f8f9fb;
+      --bg-gradient:linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      --card-bg:#ffffff;
+      --card-border:#e2e8f0;
+      --text-primary:#0f172a; /* slate-900 */
+      --text-secondary:#64748b; /* slate-500 */
+      --accent:#667eea;
+      --accent-2:#764ba2;
+      --free:#10b981;
+      --paid:#f59e0b;
+      --shadow:rgba(3,7,18,0.08);
+      --max:1200px;
+      --ring: 0 0 0 3px rgba(102,126,234,0.18);
+      --focus: 2px solid #6d28d9;
+    }
+
+    /* Dark theme (manual toggle) */
+    :root[data-theme="dark"]{
+      --bg-light:#0b1020;
+      --bg-secondary:#121833;
+      --card-bg:#0f1428;
+      --card-border:#1f2a44;
+      --text-primary:#e5e7eb;
+      --text-secondary:#9aa4b2;
+      --shadow:rgba(0,0,0,0.4);
+    }
+
+    /* Dark theme (system preference, unless user chose) */
+    @media (prefers-color-scheme: dark){
+      :root:not([data-theme="light"]) {
+        --bg-light:#0b1020;
+        --bg-secondary:#121833;
+        --card-bg:#0f1428;
+        --card-border:#1f2a44;
+        --text-primary:#e5e7eb;
+        --text-secondary:#9aa4b2;
+        --shadow:rgba(0,0,0,0.4);
+      }
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+      line-height:1.6;
+      color:var(--text-primary);
+      background:var(--bg-light);
+      position:relative;
+      overflow-x:hidden;
+      text-rendering:optimizeLegibility;
+      -webkit-font-smoothing:antialiased;
+    }
+    body::before{
+      content:'';
+      position:fixed;inset:0;
+      background:
+        radial-gradient(circle at 20% 50%, rgba(102,126,234,0.06) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(118,75,162,0.06) 0%, transparent 50%);
+      z-index:-1;pointer-events:none;
+    }
+
+    a{color:inherit;text-decoration:none}
+    a:focus-visible{outline:var(--focus);outline-offset:2px;border-radius:6px}
+    :focus-visible{outline:var(--focus);outline-offset:2px}
+
+    .skip-link{
+      position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;
+    }
+    .skip-link:focus{
+      position:fixed;left:16px;top:16px;width:auto;height:auto;background:var(--bg-secondary);
+      color:var(--accent);padding:10px 14px;border-radius:10px;border:2px solid var(--card-border);
+      z-index:1001;
+    }
+
+    /* Header */
+    header{
+      background:var(--bg-light);
+      box-shadow:0 2px 16px var(--shadow);
+      padding:14px 0;
+      position:sticky;top:0;z-index:1000;
+      border-bottom:1px solid var(--card-border);
+      backdrop-filter:saturate(180%) blur(8px);
+    }
+    .container{max-width:var(--max);margin:0 auto;padding:0 24px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:900;font-size:24px;background:var(--bg-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:-0.5px}
+
+    nav ul{display:flex;gap:24px;list-style:none}
+    nav a{position:relative;font-weight:600;transition:color .25s;font-size:15px;color:var(--text-secondary)}
+    nav a:hover{color:var(--accent)}
+    nav a::after{content:'';position:absolute;bottom:-6px;left:0;width:0;height:2px;background:var(--bg-gradient);transition:width .25s}
+    nav a:hover::after{width:100%}
+
+    .header-actions{display:flex;align-items:center;gap:10px}
+    .theme-toggle{
+      border:2px solid var(--card-border);background:var(--bg-secondary);color:var(--text-primary);
+      padding:8px 12px;border-radius:12px;cursor:pointer;font-weight:700;display:inline-flex;align-items:center;gap:8px
+    }
+    .theme-toggle:hover{box-shadow:var(--ring)}
+
+    /* Main */
+    main{scroll-margin-top:100px}
+
+    /* Hero */
+    .hero{padding:72px 0 48px;text-align:center;position:relative;background:var(--bg-secondary);border-radius:20px;margin-top:16px}
+    .hero h1{
+      font-size:clamp(28px, 6vw, 56px);font-weight:900;margin:0 0 16px;background:var(--bg-gradient);
+      -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.15;letter-spacing:-1.5px
+    }
+    .hero p{color:var(--text-secondary);max-width:720px;margin:0 auto 28px;font-size:18px;line-height:1.8}
+    .cta{display:inline-block;padding:14px 28px;border-radius:50px;background:var(--bg-gradient);color:white;font-weight:800;font-size:16px;transition:transform .25s, box-shadow .25s;box-shadow:0 10px 30px rgba(102,126,234,0.25);position:relative;overflow:hidden}
+    .cta::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);transition:left .5s}
+    .cta:hover::before{left:100%}
+    .cta:hover{transform:translateY(-2px);box-shadow:0 15px 40px rgba(102,126,234,0.35)}
+
+    /* Controls */
+    .controls{margin:36px 0 20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+    .controls .field{position:relative}
+    .controls label{position:absolute;left:16px;top:-8px;background:var(--bg-light);padding:0 6px;border-radius:6px;color:var(--text-secondary);font-size:12px}
+    .controls input{padding:14px 44px 14px 16px;border:2px solid var(--card-border);border-radius:14px;background:var(--bg-light);color:var(--text-primary);min-width:300px;font-size:15px;transition:border-color .25s, box-shadow .25s}
+    .controls input:focus{outline:none;border-color:var(--accent);box-shadow:var(--ring)}
+    .controls input::placeholder{color:var(--text-secondary)}
+    .controls kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);font-size:12px;color:var(--text-secondary);border:1px solid var(--card-border);border-bottom-width:2px;padding:2px 6px;border-radius:6px;background:var(--bg-secondary)}
+
+    .filters{display:inline-flex;gap:8px;border:2px solid var(--card-border);border-radius:14px;padding:6px;background:var(--bg-light)}
+    .filters [role="button"]{padding:10px 14px;border-radius:10px;font-weight:700;font-size:13px;cursor:pointer;transition:transform .2s, background .2s, border-color .2s;border:2px solid transparent}
+    .filters [aria-pressed="true"]{background:var(--bg-secondary);border-color:var(--accent);color:var(--accent)}
+
+    .filter-free{background:rgba(16,185,129,0.08);color:var(--free)}
+    .filter-paid{background:rgba(245,158,11,0.08);color:var(--paid)}
+
+    .result-meta{margin-top:6px;text-align:center;color:var(--text-secondary);font-size:14px}
+
+    /* Modern grid list */
+    .list{margin:24px 0;padding:0;list-style:none;display:grid;gap:20px;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr))}
+    .list li{position:relative;background:var(--card-bg);padding:24px;border-radius:18px;border:2px solid var(--card-border);display:flex;align-items:flex-start;gap:16px;transition:transform .25s cubic-bezier(.4,0,.2,1), box-shadow .25s, border-color .25s;overflow:hidden;box-shadow:0 2px 8px var(--shadow)}
+    .list li:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 12px 32px rgba(102,126,234,0.15)}
+
+    .list-icon{font-size:34px;flex-shrink:0;width:64px;height:64px;display:flex;align-items:center;justify-content:center;background:var(--bg-gradient);border-radius:14px;animation:float 3s ease-in-out infinite;color:#fff}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+    @media (prefers-reduced-motion: reduce){.list-icon{animation:none}}
+
+    .list-content{flex:1}
+    .list h3{margin:0 0 6px;font-size:20px;font-weight:800;display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--text-primary)}
+    .badge{font-size:11px;padding:4px 10px;border-radius:20px;font-weight:800;text-transform:uppercase;letter-spacing:.5px}
+    .free{background:rgba(16,185,129,0.1);color:var(--free);border:1px solid rgba(16,185,129,0.3)}
+    .paid{background:rgba(245,158,11,0.1);color:var(--paid);border:1px solid rgba(245,158,11,0.3)}
+    .meta{font-size:13px;color:var(--text-secondary);margin-top:2px;font-weight:600}
+    .list p{margin:10px 0 0;color:var(--text-secondary);font-size:15px;line-height:1.7}
+    .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+    .actions a{display:inline-flex;align-items:center;font-size:14px;padding:10px 16px;border-radius:12px;background:var(--bg-secondary);color:var(--accent);font-weight:700;border:2px solid var(--card-border);transition:transform .2s, background .2s, border-color .2s}
+    .actions a:hover{background:var(--bg-gradient);color:white;border-color:transparent;transform:translateY(-2px);box-shadow:0 4px 12px rgba(102,126,234,0.2)}
+
+    /* Section titles */
+    .section-title{text-align:center;margin:56px 0 28px;font-size:clamp(22px,4vw,36px);font-weight:900;background:var(--bg-gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:-1px}
+
+    /* Comparison table */
+    .compare{margin:56px 0;overflow-x:auto}
+    table{width:100%;border-collapse:collapse;background:var(--card-bg);border-radius:20px;overflow:hidden;border:2px solid var(--card-border);box-shadow:0 2px 8px var(--shadow)}
+    th,td{padding:20px;text-align:left;border-bottom:1px solid var(--card-border);font-size:15px}
+    th{background:var(--bg-secondary);font-weight:800;color:var(--text-primary);text-transform:uppercase;font-size:12px;letter-spacing:1px}
+    td{color:var(--text-secondary)}
+    tr:last-child td{border-bottom:none}
+    tbody tr{transition:background .2s}
+    tbody tr:hover{background:var(--bg-secondary)}
+
+    /* FAQ */
+    .faq{margin:56px 0}
+    details{background:var(--card-bg);padding:20px;border-radius:16px;border:2px solid var(--card-border);margin:14px 0;transition:border-color .2s, background .2s;box-shadow:0 2px 8px var(--shadow)}
+    details:hover{border-color:var(--accent)}
+    details[open]{background:var(--bg-secondary);border-color:var(--accent)}
+    summary{cursor:pointer;font-weight:800;font-size:16px;color:var(--text-primary);list-style:none;display:flex;align-items:center;gap:10px}
+    summary::-webkit-details-marker{display:none}
+    summary::before{content:'→';font-size:20px;transition:transform .2s;color:var(--accent);font-weight:bold}
+    details[open] summary::before{transform:rotate(90deg)}
+    details p{margin-top:14px;padding-left:24px;color:var(--text-secondary);line-height:1.7}
+
+    /* Footer */
+    footer{padding:32px 0;color:var(--text-secondary);font-size:14px;text-align:center;border-top:2px solid var(--card-border);margin-top:72px;background:var(--bg-secondary);border-radius:20px}
+
+    /* Empty state */
+    .empty{display:none;align-items:center;justify-content:center;gap:12px;padding:20px;border:2px dashed var(--card-border);border-radius:16px;color:var(--text-secondary);background:var(--card-bg)}
+    .empty[aria-hidden="false"]{display:flex}
+
+    /* Mobile */
+    @media(max-width:768px){
+      .hero{padding:48px 0 36px}
+      nav ul{gap:14px}
+      .actions{flex-direction:column}
+      .actions a{width:100%;justify-content:center}
+      th,td{font-size:13px;padding:12px}
+      .controls{flex-direction:column;width:100%}
+      .controls .field, .controls input{width:100%}
+    }
+  </style>
+
+  <script>
+    // Respect saved theme ASAP (avoid FOUC)
+    (function(){
+      try{
+        var stored=localStorage.getItem('theme');
+        if(stored){document.documentElement.setAttribute('data-theme', stored);} 
+        document.documentElement.classList.remove('no-js');
+      }catch(e){}
+    })();
+  </script>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "AI Araçları",
+    "url": "https://www.orneksite.com/",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.orneksite.com/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link">İçeriğe atla</a>
+  <header>
+    <div class="container nav">
+      <div class="brand" aria-label="AI Araçları ana sayfa">AI Araçları</div>
+      <nav aria-label="Ana gezinme">
+        <ul>
+          <li><a href="#tools">Araçlar</a></li>
+          <li><a href="#compare">Karşılaştırma</a></li>
+          <li><a href="#faq">SSS</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Koyu mod">
+          <span aria-hidden="true">🌙</span> <span class="toggle-text">Koyu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+    <section class="hero">
+      <h1>Modern Yapay Zeka Araçlarını Keşfedin</h1>
+      <p>Yapay zeka araçlarını işlevlerine göre modern, SEO uyumlu ve kullanıcı dostu tasarımla tanıyın. Yeni nesil teknolojilerle tanışın ve işinizi dönüştürün.</p>
+      <a href="#tools" class="cta" aria-label="Araçları keşfet bölümüne git">Araçları Keşfet</a>
+    </section>
+
+    <section id="tools" aria-labelledby="tools-title">
+      <h2 id="tools-title" class="section-title">Popüler AI Araç Kategorileri</h2>
+
+      <div class="controls" role="search">
+        <div class="field">
+          <label for="search">Ara</label>
+          <input type="text" id="search" name="q" placeholder="Araç ara (Esc temizler)" autocomplete="off" aria-controls="tool-list" aria-describedby="result-count">
+          <kbd>⌘/Ctrl + K</kbd>
+        </div>
+
+        <div class="filters" role="group" aria-label="Fiyat filtreleri">
+          <button type="button" class="filter-all" data-filter="all" role="button" aria-pressed="true">🌟 Tümü</button>
+          <button type="button" class="filter-free" data-filter="free" role="button" aria-pressed="false">✨ Ücretsiz</button>
+          <button type="button" class="filter-paid" data-filter="paid" role="button" aria-pressed="false">💎 Ücretli</button>
+        </div>
+      </div>
+
+      <div id="result-count" class="result-meta" role="status" aria-live="polite"></div>
+      <div id="empty" class="empty" aria-hidden="true">🔎 Sonuç bulunamadı. Farklı bir anahtar kelime deneyin veya filtreyi değiştirin.</div>
+
+      <ul class="list" id="tool-list">
+        <li data-type="free">
+          <span class="list-icon" aria-hidden="true">💬</span>
+          <div class="list-content">
+            <h3>Chatbot & Dil Modelleri <span class="badge free">Ücretsiz</span></h3>
+            <div class="meta">Son güncelleme: Eylül 2025</div>
+            <p>Metin üretimi, sohbet ve içerik oluşturma için en çok tercih edilen araçlardır. Doğal dil işleme teknolojisiyle güçlendirilmiş yapay zeka asistanları.</p>
+            <div class="actions">
+              <a href="#" aria-label="Chatbot & Dil Modelleri resmi sitesi">Resmi Site</a>
+              <a href="#" aria-label="Chatbot & Dil Modelleri detaylı inceleme">Detaylı İnceleme</a>
+            </div>
+          </div>
+        </li>
+        <li data-type="paid">
+          <span class="list-icon" aria-hidden="true">🎨</span>
+          <div class="list-content">
+            <h3>Görüntü Oluşturma <span class="badge paid">Ücretli</span></h3>
+            <div class="meta">Son güncelleme: Ağustos 2025</div>
+            <p>Reklam, tasarım ve sanat için görseller üretmenizi sağlar. Yaratıcı projelerinizde benzersiz görsellerle fark yaratın.</p>
+            <div class="actions">
+              <a href="#" aria-label="Görüntü Oluşturma resmi sitesi">Resmi Site</a>
+              <a href="#" aria-label="Görüntü Oluşturma detaylı inceleme">Detaylı İnceleme</a>
+            </div>
+          </div>
+        </li>
+        <li data-type="free">
+          <span class="list-icon" aria-hidden="true">💻</span>
+          <div class="list-content">
+            <h3>Kod Yardımcıları <span class="badge free">Ücretsiz</span></h3>
+            <div class="meta">Son güncelleme: Temmuz 2025</div>
+            <p>Otomatik tamamlama, hata bulma ve kod örnekleri sunar. Geliştirme sürecinizi hızlandırın ve kod kalitenizi artırın.</p>
+            <div class="actions">
+              <a href="#" aria-label="Kod Yardımcıları resmi sitesi">Resmi Site</a>
+              <a href="#" aria-label="Kod Yardımcıları detaylı inceleme">Detaylı İnceleme</a>
+            </div>
+          </div>
+        </li>
+        <li data-type="paid">
+          <span class="list-icon" aria-hidden="true">📊</span>
+          <div class="list-content">
+            <h3>Veri Analizi & Görselleştirme <span class="badge paid">Ücretli</span></h3>
+            <div class="meta">Son güncelleme: Haziran 2025</div>
+            <p>Büyük verileri işler ve anlamlı görselleştirmeler oluşturur. Verilerinizden içgörüler çıkarın ve bilinçli kararlar alın.</p>
+            <div class="actions">
+              <a href="#" aria-label="Veri Analizi ve Görselleştirme resmi sitesi">Resmi Site</a>
+              <a href="#" aria-label="Veri Analizi ve Görselleştirme detaylı inceleme">Detaylı İnceleme</a>
+            </div>
+          </div>
+        </li>
+        <li data-type="free">
+          <span class="list-icon" aria-hidden="true">⚙️</span>
+          <div class="list-content">
+            <h3>İş Otomasyonu <span class="badge free">Ücretsiz</span></h3>
+            <div class="meta">Son güncelleme: Mayıs 2025</div>
+            <p>Tekrarlayan görevleri otomatik hale getirerek zamandan tasarruf sağlar. İş akışlarınızı optimize edin ve verimliliği artırın.</p>
+            <div class="actions">
+              <a href="#" aria-label="İş Otomasyonu resmi sitesi">Resmi Site</a>
+              <a href="#" aria-label="İş Otomasyonu detaylı inceleme">Detaylı İnceleme</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="compare" id="compare" aria-labelledby="compare-title">
+      <h2 id="compare-title" class="section-title">Kısa Karşılaştırma</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Başlık</th>
+            <th>Tür</th>
+            <th>Kullanım</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Chatbot & Dil Modelleri</td>
+            <td>Ücretsiz</td>
+            <td>Sohbet, içerik üretimi</td>
+          </tr>
+          <tr>
+            <td>Görüntü Oluşturma</td>
+            <td>Ücretli</td>
+            <td>Tasarım, reklam, sanat</td>
+          </tr>
+          <tr>
+            <td>Kod Yardımcıları</td>
+            <td>Ücretsiz</td>
+            <td>Otomatik tamamlama, hata bulma</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="section-title">Sık Sorulan Sorular</h2>
+      <details>
+        <summary>Yapay zeka araçları güvenli midir?</summary>
+        <p>Veri gizliliğine dikkat eden ve güvenilir sağlayıcıları seçerseniz güvenlidir. Reputable firmaların araçlarını kullanmak ve veri koruma politikalarını incelemek önemlidir.</p>
+      </details>
+      <details>
+        <summary>Hangi aracı seçmeliyim?</summary>
+        <p>Kullanım amacınıza göre chatbot, görüntü üretici veya analiz araçları tercih edebilirsiniz. İhtiyaçlarınızı değerlendirin ve buna göre karar verin.</p>
+      </details>
+      <details>
+        <summary>Ücretsiz araçlar yeterli mi?</summary>
+        <p>Birçok ücretsiz araç, temel ihtiyaçları karşılamak için yeterlidir. Profesyonel kullanım için ücretli sürümlere geçiş yapabilirsiniz.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <div>© 2025 AI Araçları • Modern & SEO Uyumlu Tasarım</div>
+  </footer>
+
+  <script defer>
+    (function(){
+      const searchInput = document.getElementById('search');
+      const listElement = document.getElementById('tool-list');
+      const toolItems = Array.from(listElement.getElementsByTagName('li'));
+      const resultCount = document.getElementById('result-count');
+      const emptyState = document.getElementById('empty');
+      const themeToggle = document.getElementById('theme-toggle');
+      const filterButtons = Array.from(document.querySelectorAll('.filters [role="button"]'));
+
+      let state = { query: '', type: 'all' };
+
+      function normalize(text){ return text.toLowerCase(); }
+
+      function applyFilters(){
+        const q = normalize(state.query);
+        let visible = 0;
+        const shouldShow = (item) => {
+          const typeOk = state.type === 'all' || item.getAttribute('data-type') === state.type;
+          if(!q) return typeOk;
+          const text = normalize(item.innerText);
+          return typeOk && text.includes(q);
+        };
+        toolItems.forEach(item => {
+          if(shouldShow(item)){
+            item.style.display = '';
+            visible++;
+          } else {
+            item.style.display = 'none';
+          }
+        });
+        resultCount.textContent = `${visible} araç listelendi`;
+        const noResults = visible === 0;
+        emptyState.setAttribute('aria-hidden', String(!noResults));
+      }
+
+      // Search input
+      searchInput.addEventListener('input', function(){
+        state.query = this.value || '';
+        applyFilters();
+      });
+
+      // ESC clears search
+      window.addEventListener('keydown', (e)=>{
+        const isMetaK = (e.key.toLowerCase() === 'k' && (e.metaKey || e.ctrlKey));
+        if(e.key === 'Escape' && searchInput.value){ searchInput.value = ''; state.query=''; applyFilters(); searchInput.focus(); }
+        if(isMetaK){ e.preventDefault(); searchInput.focus(); }
+      });
+
+      // Filters
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+          state.type = filter;
+          filterButtons.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+          applyFilters();
+        });
+      });
+
+      // Theme toggle
+      function setTheme(theme){
+        document.documentElement.setAttribute('data-theme', theme);
+        localStorage.setItem('theme', theme);
+        const isDark = theme === 'dark';
+        themeToggle.setAttribute('aria-pressed', String(isDark));
+        themeToggle.querySelector('.toggle-text').textContent = isDark ? 'Açık' : 'Koyu';
+        themeToggle.setAttribute('aria-label', isDark ? 'Açık mod' : 'Koyu mod');
+        themeToggle.firstElementChild.textContent = isDark ? '☀️' : '🌙';
+      }
+      themeToggle.addEventListener('click', () => {
+        const current = document.documentElement.getAttribute('data-theme') || 'light';
+        setTheme(current === 'dark' ? 'light' : 'dark');
+      });
+      // Initialize pressed state
+      (function initThemePressed(){
+        const current = document.documentElement.getAttribute('data-theme') || 'light';
+        themeToggle.setAttribute('aria-pressed', String(current === 'dark'));
+      })();
+
+      // Initial render
+      applyFilters();
+    })();
+  </script>
+</body>
+</html>
